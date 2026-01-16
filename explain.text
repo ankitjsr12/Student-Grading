@@ -1,0 +1,19 @@
+Start
+   ↓
+Show beautiful menu again & again
+   ↓
+User chooses 1 → Add student
+   • Ask name
+   • Ask roll number
+   • Ask how many subjects
+   • For each subject: ask name + marks
+   • Calculate percentage & grade
+   • Save student in list
+   ↓
+User chooses 2 → See all students with nice formatting
+   ↓
+User chooses 3 → Search (works even if you type only part of name/roll)
+   ↓
+User chooses 4 → See merit list / ranking
+   ↓
+User chooses 6 → Bye bye!
